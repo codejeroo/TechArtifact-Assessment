@@ -1,6 +1,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+
 * {
     margin: 0;
     border: 0;
@@ -10,5 +11,224 @@
 
 
 
+body {
+    min-height: 100vh;
+}
+
+
+
+/* Display Config */
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.section-container {
+    display: flex;
+    gap: 20px;
+}
+
+.content-row {
+    display: flex;
+    column-gap: 30px;
+    width: 100%;
+}
+
+
+
+/* Header, Titles Config */
+
+.main-title {
+    font-size: 1rem;
+    margin-bottom: 1em;
+    margin-left: 0;
+    text-align: left;
+    padding-left: 0;
+}
+
+.sub-header {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 1em;
+}
+
+section {
+    margin-bottom: 2em;
+    line-height: 1.5;
+}
+
+p {
+    color: #222B38;
+}
+
+
+
+
+/* Nav Config, Questionnaire Config*/
+
+
+.nav-links {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links > li {
+    margin-bottom: 0.5em;
+}
+
+.nav-links > li > a {
+    text-decoration: none;
+    font-size: 0.8rem;
+    color: #222B38;
+}
+
+.nav-links > li.active > a {
+    background: linear-gradient(90deg, #F44336, #FF9800);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+}
+
+.nav-links > li.active > a {
+    color: #F44336;
+    font-weight: 600;
+}
+
+.nav-bar {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    min-width: 200px;
+    flex-shrink: 0;
+    position: sticky;
+    top: 0;
+    height: fit-content;
+}
+
+.nav-bar .sub-header {
+    margin-left: 0;
+    margin-bottom: 0.5em;
+}
+
+
+.questionnaire-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 250px;
+    align-items: center;
+    border: 1px solid #FFE6E9;
+    border-radius: 15px;
+}
+
+.questionnaire-container > ol > li {
+    font-weight: 500;
+    font-size: 1rem;
+    margin-bottom: 1em;
+}
+
+.questionnaire-container > button {
+    border-radius: 20px;
+    margin-bottom: 1em;
+    color: white;
+    padding: 15px 70px;
+    background-color: #E23843;
+}
+
+.questionnaire-container > span {
+    margin-top: 1em;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+/* Participate Section */
+
+.participate-section {
+    margin-bottom: 2em;
+}
+
+.participate-section > ul > li {
+    color: #222B38;
+}
+
+.about-research-section {
+    margin-bottom: 2em;
+}
+
+.main-container {
+    flex: 1;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding-right: 15px;
+    scrollbar-width: none;
+}
+
+.main-container::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+/* Boxes */
+
+
+.color-box {
+    border-radius: 12px;
+    width: 240px;
+    height: 80px;
+    margin-bottom: 1em;
+}
+
+.red {
+    background-color: #F44336;
+    
+}
+
+.blue {
+    margin-top: 1em;
+    background-color: #081D51;
+}
+
+
+
+/* Study  Extension*/
+
+
+.study-location-section {
+    width: 100%;
+}
+
+.study-location-section h3 {
+    text-align: left;
+    margin-left: 0;
+}
+
+
+
+.highlight {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1em 0;
+    font-weight: 600;
+    color: #222B38;
+}
+
+.about-univ {
+    font-size: 1rem;
+    text-decoration: underline;
+    font-weight: 400;
+}
 
 
