@@ -10,6 +10,10 @@
 }
 
 
+:root {
+    
+}
+
 
 body {
     min-height: 100vh;
@@ -141,6 +145,10 @@ p {
     color: white;
     padding: 15px 70px;
     background-color: #E23843;
+}
+
+.questionnaire-container > button:hover {
+    cursor: pointer;
 }
 
 .questionnaire-container > span {
